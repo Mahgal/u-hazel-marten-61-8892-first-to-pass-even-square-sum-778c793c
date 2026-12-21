@@ -3,7 +3,7 @@
 Draft: map(int, split) then square the evens. Correct, but it
 converts every token, including 1,000-digit odd ones it will throw
 away.
-Revision: parity is the last digit, so check the token's final byte
+Revision (second pass): parity is the last digit, so check the token's final byte
 first and only convert evens. Exact Python ints throughout; the
 answer fits the default int-to-text limit per the brief.
 """
